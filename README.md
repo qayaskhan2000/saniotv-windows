@@ -2,7 +2,7 @@
 
 # SANIO 4K TV for Windows
 
-Movies and series from your Stremio addons, on your Windows PC. By **SANIO Software House**.
+Movies, series, dramas, YouTube (NBOX) and live TV on your Windows PC. By **SANIO Software House**.
 
 ## Download
 
@@ -21,7 +21,16 @@ Nothing else needs to be installed: the video player is inside the app.
 - Built-in player: pause, seek, audio and subtitle tracks, full screen
 - **Sources** button in the player: switch to another link without leaving the video
 - Continue Watching: starts again where you stopped
+- **Quality** button (⚙): YouTube and live TV quality (Auto, 1080p, 720p, 480p, 360p)
+- **Screen** button (▣): Fit Ratio, Stretch, Zoom (crop), like the Android app
+- **Dramas**: Pakistani and Turkish drama hubs
+- **NBOX**: YouTube, played in the SANIO player
+- **Live TV**: channels that reconnect by themselves when the stream drops
+- **Look & Feel**: themes, accent colours, fonts and sizes
+- App updates: the app offers new versions by itself and keeps your settings
 - Your own Stremio account and a TorBox key in Settings (TorBox plays torrent links)
+
+> Using a VPN such as Cloudflare WARP? YouTube may refuse videos to apps on VPN addresses. Exclude `youtube.com` and `googlevideo.com` from the VPN (split tunnel).
 
 ## Keyboard
 
@@ -32,7 +41,10 @@ Nothing else needs to be installed: the video player is inside the app.
 | Esc / Backspace | back | back |
 | Space | | pause / play |
 | S | | Sources |
-| N | | next link |
+| N | | next link / episode / channel |
+| B | | previous episode / channel |
+| E | | episode / playlist / channel list |
+| Z | | screen: Fit / Stretch / Zoom |
 | F | | full screen |
 | M | | mute |
 
