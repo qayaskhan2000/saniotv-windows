@@ -23,14 +23,14 @@ Nothing else needs to be installed: the video player is inside the app.
 - Continue Watching: starts again where you stopped
 - **Quality** button (⚙): YouTube and live TV quality (Auto, 1080p, 720p, 480p, 360p)
 - **Screen** button (▣): Fit Ratio, Stretch, Zoom (crop), like the Android app
-- **Dramas**: Pakistani and Turkish drama hubs
+- **Dramas**: Pakistani and Turkish drama hubs, with more than 340 ARY titles. ARY episodes that are not on YouTube open in ARY Plus's own player, with its ads, in a Microsoft Edge or Chrome window
 - **NBOX**: YouTube, played in the SANIO player
 - **Live TV**: channels that reconnect by themselves when the stream drops
 - **Look & Feel**: themes, accent colours, fonts and sizes
 - App updates: the app offers new versions by itself and keeps your settings
 - Your own Stremio account and a TorBox key in Settings (TorBox plays torrent links)
 
-> Using a VPN such as Cloudflare WARP? YouTube may refuse videos to apps on VPN addresses. Exclude `youtube.com` and `googlevideo.com` from the VPN (split tunnel).
+> Using a VPN such as Cloudflare WARP? YouTube may refuse videos to apps on VPN addresses. Exclude `youtube.com` and `googlevideo.com` from the VPN (split tunnel). ARY Plus may show "Ads Are Blocked" for the same reason: turn the VPN or ad blocker off to watch there.
 
 ## Keyboard
 
